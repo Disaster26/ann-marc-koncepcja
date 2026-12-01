@@ -1,0 +1,463 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow" data-podglad>
+<title>Okna historyczne do zabytków | Stolarnia Ann-Marc, Łomnica k. Jeleniej Góry</title>
+<meta name="description" content="Rodzinna stolarnia Ann-Marc od 1993 roku: drewniane okna i drzwi do zabytków, odtwarzane na wzór oryginału w uzgodnieniu z konserwatorem. Nowość: domy szachulcowe (mur pruski).">
+<link rel="canonical" href="https://ann-marc.com/">
+<link rel="preload" href="fonts/marcellus-rdzen.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/manrope-rdzen.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-6 -4 52 66'%3E%3Crect x='-6' y='-4' width='52' height='66' fill='%230E6F67'/%3E%3Cpath fill='%23fff' d='M0 0h10v7h5V0h10v7h5V0h10v14H0zM0 16h19v9H0zM21 16h19v9H21zM0 27h19v9H0zM21 27h19v9H21zM0 38h19v9H0zM21 38h19v9H21zM0 49h19v9H0zM21 49h19v9H21z'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:"Marcellus";font-weight:400;font-display:swap;src:url(fonts/marcellus-rdzen.woff2) format("woff2");unicode-range:U+0020-007E,U+00A0,U+00A9,U+00AB,U+00B0,U+00B7,U+00BB,U+00D3,U+00F3,U+2013,U+2018-2019,U+201C-201E,U+2022,U+2026}
+@font-face{font-family:"Marcellus";font-weight:400;font-display:swap;src:url(fonts/marcellus-pl.woff2) format("woff2");unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
+@font-face{font-family:"Manrope";font-weight:400 800;font-display:swap;src:url(fonts/manrope-rdzen.woff2) format("woff2");unicode-range:U+0020-007E,U+00A0,U+00A9,U+00AB,U+00B0,U+00B2,U+00B7,U+00BB,U+00D3,U+00D7,U+00F3,U+2013-2014,U+2018-2019,U+201C-201E,U+2022,U+2026,U+20AC}
+@font-face{font-family:"Manrope";font-weight:400 800;font-display:swap;src:url(fonts/manrope-pl.woff2) format("woff2");unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
+:root{--tur:#3FBFB0;--tur2:#4FD2CA;--mor:#0E6F67;--mor2:#0A5A54;--noc:#0B2B29;--ink:#13201F;--mut:#4E5E5C;--sz:#F1F4F4;--lin:#D5DEDD;--hh:64px;--w:calc(100vw - 32px);--gap:clamp(72px,9vw,136px)}
+@media (min-width:960px){:root{--hh:84px;--w:min(88vw,1320px)}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:var(--hh)}
+body{margin:0;font:400 17px/1.65 Manrope,system-ui,sans-serif;color:var(--ink);background:#fff;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.12;margin:0;letter-spacing:.01em}
+h2{font-size:clamp(32px,4.2vw,56px)}
+h3{font-size:clamp(22px,2vw,27px)}
+p{margin:0 0 1em}
+.w{width:var(--w);margin:0 auto}
+.sek{padding:var(--gap) 0}
+.szara{background:var(--sz)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;font:700 16px/1 Manrope,sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.btn-g{background:var(--mor);color:#fff}
+.btn-g:hover{background:var(--mor2)}
+.btn-j{background:#fff;color:var(--noc)}
+.btn-j:hover{background:var(--tur2)}
+.btn-o{border-color:rgba(255,255,255,.75);color:#fff}
+.btn-o:hover{background:#fff;color:var(--noc)}
+.btn-c{border-color:var(--noc);color:var(--noc)}
+.btn-c:hover{background:var(--noc);color:#fff}
+/* znak wieży z logo */
+.wieza{width:auto;height:1em;fill:currentColor}
+/* naglowek */
+.nag{position:fixed;inset:0 0 auto;height:var(--hh);z-index:50;color:#fff;transition:background .25s,color .25s,box-shadow .25s}
+.nag::before{content:"";position:absolute;inset:0 0 -40px;background:linear-gradient(rgba(6,26,24,.7),rgba(6,26,24,0));pointer-events:none;transition:opacity .25s}
+.nag.tlo{background:#fff;color:var(--noc);box-shadow:0 1px 0 var(--lin)}
+.nag.tlo::before{opacity:0}
+.nag .w{position:relative;height:100%;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo .kw{display:grid;place-items:center;width:40px;height:48px;background:var(--mor);color:#fff;font-size:32px}
+.nag.tlo .logo .kw{background:var(--mor)}
+.logo .nz{display:flex;flex-direction:column;line-height:1}
+.logo .nz b{font:400 20px/1 Marcellus,serif;letter-spacing:.32em}
+.logo .nz small{font:600 9.5px/1 Manrope,sans-serif;letter-spacing:.34em;margin-top:6px;opacity:.85}
+.menu{display:none}
+.menu a{text-decoration:none;font-weight:600;font-size:15px;padding:8px 0;border-bottom:2px solid transparent}
+.menu a:hover{border-color:currentColor}
+.jezyki{display:flex;gap:2px;font:700 13px/1 Manrope,sans-serif}
+.jezyki button{font:inherit;color:inherit;background:none;border:1px solid transparent;padding:8px 9px;cursor:pointer;opacity:.75}
+.jezyki button[aria-pressed=true]{opacity:1;border-color:currentColor}
+.jezyki button.wkr{opacity:.45}
+.prawa{display:flex;align-items:center;gap:8px}
+.burg{width:44px;height:44px;background:none;border:0;color:inherit;display:grid;place-items:center;cursor:pointer}
+.burg span,.burg span::before,.burg span::after{display:block;width:22px;height:2px;background:currentColor;position:relative;content:""}
+.burg span::before{position:absolute;top:-7px}.burg span::after{position:absolute;top:7px}
+.mmenu{position:fixed;inset:var(--hh) 0 0;background:var(--noc);color:#fff;z-index:49;padding:28px 16px;display:none;flex-direction:column;gap:6px}
+.mmenu.otw{display:flex}
+.mmenu a{font:400 28px/1.2 Marcellus,serif;text-decoration:none;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.12)}
+.mmenu .btn{margin-top:22px;font:700 17px/1 Manrope,sans-serif;border:0}
+@media (min-width:1100px){.menu{display:flex;gap:28px}.burg{display:none}}
+@media (max-width:420px){.logo .nz small{display:none}.logo .nz b{font-size:17px;letter-spacing:.24em}.jezyki button{padding:8px 6px}}
+/* hero: okno ze szprosami, w szybach realizacje */
+.hero{position:relative;min-height:max(100svh,600px);display:flex;align-items:flex-end;color:#fff;background:var(--noc);overflow:hidden}
+.szyby{position:absolute;inset:0;display:grid;grid-template-columns:repeat(2,1fr);grid-template-rows:repeat(3,1fr);gap:5px;background:#DCE8E6}
+.szyby img{width:100%;height:100%;object-fit:cover}
+.szyby img:nth-child(n+7){display:none}
+@media (min-width:700px){.szyby{grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(2,1fr);gap:7px}.szyby img:nth-child(n+7){display:none}}
+@media (min-width:1200px){.szyby{grid-template-columns:repeat(4,1fr)}.szyby img:nth-child(-n+8){display:block}}
+@media (min-width:2000px){.szyby{grid-template-columns:repeat(5,1fr);gap:8px}.szyby img{display:block!important}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,26,24,.35) 0%,rgba(6,26,24,.78) 30%,rgba(6,26,24,.93) 52%,rgba(6,26,24,.97) 100%)}
+@media (min-width:960px){.hero::after{background:linear-gradient(90deg,rgba(6,26,24,.96) 0%,rgba(6,26,24,.92) 44%,rgba(6,26,24,.5) 72%,rgba(6,26,24,.2) 100%),linear-gradient(180deg,rgba(6,26,24,.45),rgba(6,26,24,0) 30%)}}
+.hero .w{position:relative;z-index:2;padding:calc(var(--hh) + 32px) 0 clamp(36px,7vh,88px)}
+.hero h1{font-size:clamp(34px,5.6vw,76px);max-width:15ch}
+.hero h1 em{font-style:normal;color:var(--tur2)}
+.hero .lead{font-size:clamp(16px,1.35vw,20px);max-width:44ch;margin:20px 0 0;color:#E6F0EF}
+.hero .akcje{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero .podpis{max-width:46ch;margin:26px 0 0;font-size:13px;color:#BFD3D1;letter-spacing:.02em}
+@media (max-width:420px){.hero .akcje .btn{flex:1 1 100%}}
+/* liczby jako szyby okna */
+.firma{display:grid;grid-template-columns:minmax(0,1fr);gap:44px}
+.firma .tx p{color:var(--mut);max-width:60ch}
+.firma .tx h2{margin-bottom:24px}
+.okno4{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:var(--noc);padding:6px;align-self:start}
+.okno4 div{background:#fff;padding:26px 20px 24px}
+.okno4 b{display:block;font:400 clamp(34px,4vw,52px)/1 Marcellus,serif;color:var(--mor)}
+.okno4 b.sl{font-size:clamp(22px,3vw,44px);line-height:1.2}
+@media (max-width:480px){.okno4 div{padding:22px 14px 20px}}
+.okno4 span{display:block;margin-top:10px;font-size:15px;line-height:1.45;color:var(--mut)}
+@media (min-width:960px){.firma{grid-template-columns:1.05fr 1fr;gap:72px;align-items:center}}
+/* naglowek sekcji z wieza */
+.tyt{display:flex;flex-direction:column;gap:18px;margin-bottom:44px;max-width:780px}
+.tyt .zn{width:21px;height:30px;align-self:flex-start;color:var(--mor)}
+.tyt p{color:var(--mut);margin:0;font-size:18px}
+.ciemna .tyt .zn{color:var(--tur2)}
+.ciemna .tyt p{color:#C7D9D7}
+/* karty oferty */
+.tor{display:grid;grid-auto-flow:column;grid-auto-columns:min(78vw,320px);gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:14px;scrollbar-width:thin;cursor:grab;-webkit-overflow-scrolling:touch}
+.tor.ciag{cursor:grabbing;scroll-snap-type:none}
+.tor>*{scroll-snap-align:start}
+.tor img{pointer-events:none;-webkit-user-drag:none;user-select:none}
+.oferta .tor{grid-auto-columns:min(78vw,300px)}
+@media (min-width:1200px){.oferta .tor{grid-auto-flow:row;grid-template-columns:repeat(4,1fr);overflow:visible;cursor:auto}}
+.karta{background:#fff;border:1px solid var(--lin);display:flex;flex-direction:column}
+.karta .fot{position:relative;aspect-ratio:3/4;overflow:hidden;background:var(--sz)}
+.karta .fot img{width:100%;height:100%;object-fit:cover}
+.karta .fot::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent calc(50% - 2px),rgba(255,255,255,.85) calc(50% - 2px),rgba(255,255,255,.85) calc(50% + 2px),transparent calc(50% + 2px));opacity:0;transition:opacity .3s}
+.karta:hover .fot::after{opacity:.35}
+.karta .op{padding:22px 22px 26px}
+.karta h3{margin-bottom:10px}
+.karta p{margin:0;color:var(--mut);font-size:15.5px}
+/* realizacje */
+.real .tor{grid-auto-columns:min(84vw,460px)}
+.rk{margin:0;background:#fff}
+.rk .fot{aspect-ratio:4/3;overflow:hidden}
+.rk .fot img{width:100%;height:100%;object-fit:cover}
+.rk figcaption{padding:18px 20px 20px;display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.rk figcaption b{font:400 21px/1.2 Marcellus,serif}
+.rk figcaption span{font-size:14px;color:var(--mut);white-space:nowrap}
+.strz{display:flex;gap:8px;margin-top:22px}
+.strz button{width:52px;height:52px;border:2px solid var(--noc);background:#fff;color:var(--noc);font:700 20px/1 Manrope,sans-serif;cursor:pointer}
+.strz button:hover{background:var(--noc);color:#fff}
+/* szachulec */
+.ciemna{background:var(--noc);color:#fff}
+.nowosc{display:inline-block;align-self:flex-start;background:var(--tur2);color:var(--noc);font:800 13px/1 Manrope,sans-serif;letter-spacing:.08em;padding:9px 12px}
+.szach{display:grid;grid-template-columns:minmax(0,1fr);gap:44px}
+.szach .tx p{color:#D3E2E0;max-width:56ch}
+.szach .tx .btn{margin-top:14px}
+.ramy{display:grid;grid-template-columns:1.2fr 1fr;grid-template-rows:auto auto;gap:6px;background:#E9DCC4;padding:6px;align-self:start}
+.ramy figure{margin:0;position:relative;overflow:hidden}
+.ramy figure:first-child{grid-row:span 2}
+.ramy img{width:100%;height:100%;object-fit:cover}
+.ramy figcaption{position:absolute;left:0;bottom:0;right:0;padding:24px 12px 10px;font-size:13px;line-height:1.35;background:linear-gradient(transparent,rgba(6,26,24,.9))}
+.pp{display:flex;gap:6px;margin-top:6px;background:#E9DCC4;padding:6px}
+.pp figure{margin:0;flex:1;position:relative}
+.pp img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.pp figcaption{position:absolute;left:8px;top:8px;background:var(--noc);color:#fff;font:700 12px/1 Manrope,sans-serif;padding:7px 9px;letter-spacing:.04em}
+@media (min-width:960px){.szach{grid-template-columns:1fr 1.1fr;gap:72px;align-items:center}}
+/* proces */
+.kroki{display:grid;gap:22px;counter-reset:k}
+.krok{display:grid;grid-template-columns:110px 1fr;gap:18px;align-items:start;padding-top:22px;border-top:2px solid var(--noc)}
+.krok img{width:110px;height:146px;object-fit:cover}
+.krok b{display:block;font:400 15px/1 Manrope,sans-serif;font-weight:800;color:var(--mor);letter-spacing:.06em;margin-bottom:8px}
+.krok h3{margin-bottom:8px}
+.krok p{margin:0;color:var(--mut);font-size:15.5px}
+@media (min-width:900px){.kroki{grid-template-columns:repeat(2,1fr);gap:36px 48px}.krok{grid-template-columns:150px 1fr}.krok img{width:150px;height:200px}}
+@media (min-width:1400px){.kroki{grid-template-columns:repeat(4,1fr)}.krok{grid-template-columns:1fr}.krok img{width:100%;height:auto;aspect-ratio:3/4}}
+/* eksport */
+.eks{display:grid;grid-template-columns:minmax(0,1fr);gap:40px}
+.eks .tx p{color:var(--mut);max-width:58ch}
+.kraje{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 0;padding:0;list-style:none}
+.kraje li{border:1.5px solid var(--noc);padding:9px 14px;font-weight:700;font-size:15px}
+.wersje{background:#fff;border:1px solid var(--lin);padding:28px}
+.wersje h3{margin-bottom:12px}
+.wersje p{color:var(--mut);font-size:15.5px}
+.wbtn{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:18px}
+.wbtn button{min-height:56px;border:2px solid var(--noc);background:#fff;color:var(--noc);font:700 16px/1.2 Manrope,sans-serif;cursor:pointer;padding:8px}
+.wbtn button[aria-pressed=true]{background:var(--noc);color:#fff}
+.wbtn button.wkr{border-style:dashed;color:var(--mut);border-color:#9AAAA8}
+.wbtn button small{display:block;font-weight:600;font-size:12px;margin-top:3px}
+.komunikat{min-height:1.6em;margin:14px 0 0;font-size:14.5px;color:var(--mor);font-weight:600}
+@media (min-width:960px){.eks{grid-template-columns:1.2fr 1fr;gap:72px;align-items:center}}
+/* kontakt */
+.kont{display:grid;grid-template-columns:minmax(0,1fr);gap:44px}
+.dane{font-size:17px}
+.dane dl{margin:26px 0 0;display:grid;gap:18px}
+.dane dt{font-size:13px;font-weight:700;letter-spacing:.06em;color:var(--mut)}
+.dane dd{margin:2px 0 0;font:400 22px/1.3 Marcellus,serif}
+.dane dd a{text-decoration:none;border-bottom:1px solid var(--tur)}
+.form{background:var(--sz);padding:28px;display:grid;gap:14px}
+.form label{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:700}
+.form input,.form textarea,.form select{font:400 16px/1.4 Manrope,sans-serif;padding:13px 14px;border:1.5px solid #B7C5C3;background:#fff;color:var(--ink);width:100%}
+.form textarea{min-height:120px;resize:vertical}
+.form .btn{justify-self:start}
+.form .info{font-size:13px;color:var(--mut);margin:0}
+.mapa{margin-top:26px;aspect-ratio:16/10;background:var(--sz);border:1px solid var(--lin)}
+.mapa iframe{width:100%;height:100%;border:0}
+@media (min-width:960px){.kont{grid-template-columns:1fr 1.1fr;gap:72px}}
+/* stopka */
+.stopka{background:var(--noc);color:#B9CCCA;padding:56px 0 30px;font-size:15px}
+.stopka .w{display:grid;grid-template-columns:1fr 1fr;gap:30px 24px}
+.stopka .logo{color:#fff;grid-column:1/-1}
+.stopka h4{margin:0 0 10px;color:#fff;font:700 13px/1 Manrope,sans-serif;letter-spacing:.08em}
+.stopka a{text-decoration:none}
+.stopka a:hover{color:#fff}
+.stopka p{margin:0}
+.stopka .dol{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;border-top:1px solid rgba(255,255,255,.14);padding-top:22px;font-size:14px}
+@media (min-width:960px){.stopka .w{grid-template-columns:1.4fr 1fr 1fr 1fr}.stopka .logo{grid-column:auto;align-self:start}}
+[dir=rtl]{direction:ltr}
+.wylinka-badge{display:inline-flex;align-items:center;gap:.4em;color:inherit;text-decoration:none;font-size:.875em;line-height:1;opacity:.85}
+.wylinka-badge:hover,.wylinka-badge:focus-visible{opacity:1}
+.wylinka-badge:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:2px}
+.wylinka-badge svg{width:18px;height:18px;flex:none;overflow:visible}
+.wylinka-badge b{font-weight:600}
+.wylinka-badge .wy-old{opacity:.45;transform-origin:40px 30px;transition:transform .32s cubic-bezier(.3,.7,.4,1),opacity .32s ease-out}
+.wylinka-badge .wy-pod{opacity:0;transition:opacity .2s ease-out .08s}
+.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:translate(9px,7px) rotate(9deg);opacity:0}
+.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:1}
+@media (prefers-reduced-motion:reduce){.wylinka-badge .wy-old,.wylinka-badge .wy-pod{transition:none}.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:none;opacity:.45}.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:0}}
+</style>
+</head>
+<body>
+<header class="nag" id="nag">
+ <div class="w">
+  <a class="logo" href="#top" aria-label="Ann-Marc, strona główna">
+   <span class="kw"><svg class="wieza" viewBox="0 0 40 58" aria-hidden="true"><path d="M0 0h10v7h5V0h10v7h5V0h10v14H0zM0 16h19v9H0zM21 16h19v9H21zM0 27h19v9H0zM21 27h19v9H21zM0 38h19v9H0zM21 38h19v9H21zM0 49h19v9H0zM21 49h19v9H21z"/></svg></span>
+   <span class="nz"><b>ANN-MARC</b><small data-en="EXCLUSIVE CARPENTRY">EXCLUSIVE CARPENTRY</small></span>
+  </a>
+  <nav class="menu" aria-label="Menu">
+   <a href="#okna" data-en="Windows">Okna historyczne</a>
+   <a href="#realizacje" data-en="Projects">Realizacje</a>
+   <a href="#szachulec" data-en="Timber-frame houses">Domy szachulcowe</a>
+   <a href="#proces" data-en="Process">Proces</a>
+   <a href="#eksport" data-en="Export">Eksport</a>
+   <a href="#kontakt" data-en="Contact">Kontakt</a>
+  </nav>
+  <div class="prawa">
+   <div class="jezyki" role="group" aria-label="Język / Language">
+    <button type="button" data-lang="pl" aria-pressed="true">PL</button>
+    <button type="button" data-lang="en" aria-pressed="false">EN</button>
+   </div>
+   <button class="burg" id="burg" type="button" aria-label="Menu" aria-expanded="false"><span></span></button>
+  </div>
+ </div>
+</header>
+<nav class="mmenu" id="mmenu" aria-label="Menu mobilne">
+ <a href="#okna" data-en="Windows">Okna historyczne</a>
+ <a href="#realizacje" data-en="Projects">Realizacje</a>
+ <a href="#szachulec" data-en="Timber-frame houses">Domy szachulcowe</a>
+ <a href="#proces" data-en="Process">Proces</a>
+ <a href="#eksport" data-en="Export">Eksport</a>
+ <a href="#kontakt" data-en="Contact">Kontakt</a>
+ <a class="btn btn-j" href="tel:+48604532840">tel. 604 532 840</a>
+</nav>
+
+<main id="top">
+<section class="hero">
+ <div class="szyby" aria-hidden="true">
+  <img src="img/p-karpniki.webp" width="686" height="515" alt="" fetchpriority="high">
+  <img src="img/p-edyn-wnetrze.webp" width="704" height="528" alt="" fetchpriority="high">
+  <img src="img/p-proszowka.webp" width="676" height="507" alt="">
+  <img src="img/p-muskau.webp" width="704" height="528" alt="">
+  <img src="img/p-pieszyce.webp" width="686" height="515" alt="">
+  <img src="img/p-bukowiec.webp" width="675" height="506" alt="">
+  <img src="img/p-ciech.webp" width="676" height="507" alt="">
+  <img src="img/p-drezno.webp" width="704" height="468" alt="">
+  <img src="img/p-ciech2.webp" width="676" height="507" alt="">
+  <img src="img/p-radebeul.webp" width="704" height="528" alt="">
+ </div>
+ <div class="w">
+  <h1 data-en="Historic timber windows, <em>recreated profile by profile</em>">Okna historyczne do zabytków, <em>odtworzone profil w profil</em></h1>
+  <p class="lead" data-en="Ann-Marc is a family joinery from Łomnica near Jelenia Góra. Since 1993 we have been making windows and doors for palaces, townhouses, half-timbered houses and churches, agreed in every detail with the heritage conservator.">Ann-Marc to rodzinna stolarnia z Łomnicy pod Jelenią Górą. Od 1993 roku robimy okna i drzwi do pałaców, kamienic, domów przysłupowych i kościołów, każdy detal uzgadniając z konserwatorem zabytków.</p>
+  <div class="akcje">
+   <a class="btn btn-j" href="#kontakt" data-en="Ask for a quote">Zapytaj o wycenę</a>
+   <a class="btn btn-o" href="tel:+48604532840">tel. 604 532 840</a>
+  </div>
+  <p class="podpis" data-en="In the panes: our windows in Karpniki, Edinburgh, Proszówka, Bad Muskau and Pieszyce">W szybach: nasze okna w Karpnikach, Edynburgu, Proszówce, Bad Muskau i Pieszycach</p>
+ </div>
+</section>
+
+<section class="sek" id="o-nas">
+ <div class="w firma">
+  <div class="tx">
+   <h2 data-en="A family workshop where the window is still made by hand">Rodzinna stolarnia, w której okno wciąż powstaje w rękach stolarza</h2>
+   <p data-en="Authentic joinery is as much a part of a historic building as any other architectural detail. That is why every order is individual craft work: traditional materials, faithfully recreated profiles and details, historic hardware and the right glazing.">Autentyczna stolarka jest taką samą substancją zabytkową jak każdy inny detal architektoniczny. Dlatego każde zamówienie to indywidualna praca rzemieślnicza: tradycyjne materiały, odtworzone profile i detale, zabytkowe okucia i odpowiednie oszklenie.</p>
+   <p data-en="We gained our experience during many years of work in Germany. For every batch of windows we order the cutters needed to recreate the historic profile, so each project keeps the character of the original.">Doświadczenie zdobywaliśmy przez lata pracy na rynku niemieckim. Do każdej partii okien zamawiamy frezy potrzebne do odtworzenia historycznego profilu, tak żeby nowe okno zachowało charakter pierwowzoru.</p>
+  </div>
+  <div class="okno4">
+   <div><b>1993</b><span data-en="family business since">rodzinna firma od roku</span></div>
+   <div><b>400+</b><span data-en="cutters for historic profiles">frezów do odtwarzania historycznych profili</span></div>
+   <div><b class="sl" data-en="hundreds">setki</b><span data-en="buildings in eastern Germany with our windows">budynków we wschodnich Niemczech z naszymi oknami</span></div>
+   <div><b class="sl" data-en="dozens">dziesiątki</b><span data-en="palaces in Poland">pałaców w Polsce</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="sek szara oferta" id="okna">
+ <div class="w">
+  <div class="tyt">
+   <svg class="wieza zn" viewBox="0 0 40 58" aria-hidden="true"><path d="M0 0h10v7h5V0h10v7h5V0h10v14H0zM0 16h19v9H0zM21 16h19v9H21zM0 27h19v9H0zM21 27h19v9H21zM0 38h19v9H0zM21 38h19v9H21zM0 49h19v9H0zM21 49h19v9H21z"/></svg>
+   <h2 data-en="Unique joinery for heritage buildings">Unikatowa stolarka na obiekty zabytkowe</h2>
+   <p data-en="Windows and doors made to order, after agreeing every detail with the local conservator and the architect. We base the design on surviving originals, old documents and photographs.">Okna i drzwi na indywidualne zamówienie, po uzgodnieniu wszystkich detali z miejscowym konserwatorem zabytków i architektem. Wzór opieramy na zachowanych oryginałach, starych dokumentach i fotografiach.</p>
+  </div>
+  <div class="tor" data-tor>
+   <article class="karta"><div class="fot"><img src="img/o-okno.webp" width="482" height="643" alt="Drewniane okno skrzynkowe w kamiennym obramieniu, pałac w Karpnikach" loading="lazy"></div><div class="op"><h3 data-en="Windows true to the original">Okna na wzór oryginału</h3><p data-en="Minimal sections, most often the DJ 52 profile. The historic look stays, with warm insulating glass and modern seals.">Minimalne przekroje, najczęściej profil DJ 52. Historyczny wygląd zostaje, a w środku ciepłe szkło termoizolacyjne i nowoczesne uszczelki.</p></div></article>
+   <article class="karta"><div class="fot"><img src="img/o-luk.webp" width="414" height="589" alt="Okno łukowe ze szprosami, pałac w Karpnikach" loading="lazy"></div><div class="op"><h3 data-en="Arched and unusual windows">Okna łukowe i nietypowe</h3><p data-en="Arches, rounded tops, irregular openings. Each window is drawn and described so that every characteristic element can be recreated.">Łuki, półkola, nieregularne otwory. Każde okno jest rozrysowane i opisane, żeby odtworzyć wszystkie charakterystyczne elementy.</p></div></article>
+   <article class="karta"><div class="fot"><img src="img/o-sash.webp" width="415" height="553" alt="Okno przesuwne typu sash przygotowane dla kamienicy w Edynburgu" loading="lazy"></div><div class="op"><h3 data-en="Sash windows">Okna przesuwne (sash)</h3><p data-en="Vertical sliding sash windows, made for Edinburgh townhouses and other buildings in the British tradition.">Okna z pionowo przesuwanymi skrzydłami, wykonywane m.in. do kamienic w Edynburgu.</p></div></article>
+   <article class="karta"><div class="fot"><img src="img/o-drzwi.webp" width="676" height="507" alt="Odtworzone drzwi wejściowe pałacu w Proszówce" loading="lazy"></div><div class="op"><h3 data-en="Historic doors">Drzwi historyczne</h3><p data-en="Entrance and interior doors with recreated mouldings, panels and fittings, matched to the façade.">Drzwi wejściowe i wewnętrzne z odtworzonymi profilami, płycinami i okuciami, dopasowane do elewacji.</p></div></article>
+  </div>
+ </div>
+</section>
+
+<section class="sek real" id="realizacje">
+ <div class="w">
+  <div class="tyt">
+   <svg class="wieza zn" viewBox="0 0 40 58" aria-hidden="true"><path d="M0 0h10v7h5V0h10v7h5V0h10v14H0zM0 16h19v9H0zM21 16h19v9H21zM0 27h19v9H0zM21 27h19v9H21zM0 38h19v9H0zM21 38h19v9H21zM0 49h19v9H0zM21 49h19v9H21z"/></svg>
+   <h2 data-en="Our windows on façades of palaces, castles and townhouses">Nasze okna na fasadach pałaców, zamków i kamienic</h2>
+   <p data-en="Swipe to see more projects from Poland, Germany and Scotland.">Przesuń, żeby zobaczyć kolejne realizacje z Polski, Niemiec i Szkocji.</p>
+  </div>
+  <div class="tor" data-tor id="tor-real">
+   <figure class="rk"><div class="fot"><img src="img/r-karpniki.webp" width="686" height="515" alt="Pałac w Karpnikach po wymianie okien" loading="lazy"></div><figcaption><b data-en="Karpniki Palace">Pałac w Karpnikach</b><span data-en="Poland">Polska</span></figcaption></figure>
+   <figure class="rk"><div class="fot"><img src="img/r-proszowka.webp" width="676" height="507" alt="Pałac w Proszówce, fasada z nowymi oknami" loading="lazy"></div><figcaption><b data-en="Proszówka Palace">Pałac w Proszówce</b><span data-en="Poland">Polska</span></figcaption></figure>
+   <figure class="rk"><div class="fot"><img src="img/r-ciech.webp" width="676" height="507" alt="Pałac w Ciechanowicach z nowymi oknami" loading="lazy"></div><figcaption><b>Ciechanowice</b><span data-en="Poland">Polska</span></figcaption></figure>
+   <figure class="rk"><div class="fot"><img src="img/p-pieszyce.webp" width="686" height="515" alt="Dom szachulcowy w Pieszycach po remoncie" loading="lazy"></div><figcaption><b>Pieszyce</b><span data-en="Poland">Polska</span></figcaption></figure>
+   <figure class="rk"><div class="fot"><img src="img/p-bukowiec.webp" width="675" height="506" alt="Szpital w Bukowcu z wymienionymi oknami" loading="lazy"></div><figcaption><b data-en="Hospital in Bukowiec">Szpital w Bukowcu</b><span data-en="Poland">Polska</span></figcaption></figure>
+   <figure class="rk"><div class="fot"><img src="img/p-muskau.webp" width="704" height="528" alt="Zamek w Bad Muskau" loading="lazy"></div><figcaption><b>Bad Muskau</b><span data-en="Germany">Niemcy</span></figcaption></figure>
+   <figure class="rk"><div class="fot"><img src="img/p-drezno.webp" width="704" height="468" alt="Willa w Dreźnie z nowymi oknami" loading="lazy"></div><figcaption><b data-en="Dresden">Drezno</b><span data-en="Germany">Niemcy</span></figcaption></figure>
+   <figure class="rk"><div class="fot"><img src="img/r-hohenstein.webp" width="660" height="460" alt="Zamek Burg Hohenstein w Niemczech" loading="lazy"></div><figcaption><b>Burg Hohenstein</b><span data-en="Germany">Niemcy</span></figcaption></figure>
+   <figure class="rk"><div class="fot"><img src="img/r-edyn.webp" width="704" height="528" alt="Kamienica w Edynburgu z oknami sash" loading="lazy"></div><figcaption><b data-en="Edinburgh">Edynburg</b><span data-en="Scotland">Szkocja</span></figcaption></figure>
+  </div>
+  <div class="strz"><button type="button" data-kier="-1" aria-label="Poprzednie">&larr;</button><button type="button" data-kier="1" aria-label="Następne">&rarr;</button></div>
+ </div>
+</section>
+
+<section class="sek ciemna" id="szachulec">
+ <div class="w szach">
+  <div class="tx">
+   <div class="tyt" style="margin-bottom:26px">
+    <span class="nowosc" data-en="NEW">NOWOŚĆ</span>
+    <h2 data-en="Half-timbered houses, built by joiners">Domy szachulcowe, zbudowane rękami stolarzy</h2>
+   </div>
+   <p data-en="Half-timbering is a timber frame filled with masonry, a tradition of Lower Silesia, Lusatia and Saxony. For years we have been making windows for such houses. Now we are starting to build the houses themselves, with the same care for wood and detail.">Szachulec, czyli mur pruski, to drewniana konstrukcja szkieletowa wypełniona murem, tradycja Dolnego Śląska, Łużyc i Saksonii. Od lat robimy okna do takich domów. Teraz wprowadzamy produkcję samych domów szachulcowych, z tą samą dbałością o drewno i detal.</p>
+   <p data-en="We deliver throughout Poland. Ask about a half-timbered house for a plot, an agritourism business or a reconstruction of a historic building.">Realizujemy w całej Polsce. Zapytaj o dom szachulcowy na działkę, pod agroturystykę albo jako odtworzenie historycznego budynku.</p>
+   <a class="btn btn-j" href="#kontakt" data-en="Ask about a half-timbered house">Zapytaj o dom szachulcowy</a>
+  </div>
+  <div>
+   <div class="ramy">
+    <figure><img src="img/s-drezno.webp" width="652" height="455" alt="Dom szachulcowy w Dreźnie z oknami Ann-Marc" loading="lazy" style="aspect-ratio:auto"><figcaption data-en="Dresden, half-timbered house with our windows">Drezno, dom szachulcowy z naszymi oknami</figcaption></figure>
+    <figure><img src="img/s-nossen.webp" width="618" height="410" alt="Dom szachulcowy w Nossen" loading="lazy"><figcaption>Nossen</figcaption></figure>
+    <figure><img src="img/s-radebeul97.webp" width="649" height="457" alt="Budynek z murem pruskim w Radebeul" loading="lazy"><figcaption>Radebeul</figcaption></figure>
+   </div>
+   <div class="pp">
+    <figure><img src="img/s-przed.webp" width="653" height="490" alt="Dom szachulcowy w Pieszycach przed remontem" loading="lazy"><figcaption data-en="BEFORE">PRZED</figcaption></figure>
+    <figure><img src="img/p-pieszyce.webp" width="686" height="515" alt="Dom szachulcowy w Pieszycach po remoncie" loading="lazy"><figcaption data-en="AFTER">PO</figcaption></figure>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="sek" id="proces">
+ <div class="w">
+  <div class="tyt">
+   <svg class="wieza zn" viewBox="0 0 40 58" aria-hidden="true"><path d="M0 0h10v7h5V0h10v7h5V0h10v14H0zM0 16h19v9H0zM21 16h19v9H21zM0 27h19v9H0zM21 27h19v9H21zM0 38h19v9H0zM21 38h19v9H21zM0 49h19v9H0zM21 49h19v9H21z"/></svg>
+   <h2 data-en="From the site visit to the last hinge">Od wizyty na budowie do ostatniego zawiasu</h2>
+  </div>
+  <div class="kroki">
+   <div class="krok"><img src="img/w-detal.webp" width="676" height="507" alt="Pomiar i detal skrzydła okiennego" loading="lazy"><div><b>I</b><h3 data-en="On site">Na budowie</h3><p data-en="The process starts when we arrive on site. Based on the collected data we prepare the design, and every window is drawn and described.">Proces zaczyna się od przyjazdu na budowę. Na podstawie zebranych danych ustalamy projekt, a każde okno zostaje rozrysowane i opisane.</p></div></div>
+   <div class="krok"><img src="img/w-ramy.webp" width="384" height="512" alt="Ościeżnice i skrzydła w stolarni" loading="lazy"><div><b>II</b><h3 data-en="Frames and sashes">Ościeżnice i skrzydła</h3><p data-en="We use top quality timber. After the frames and sashes are made, we recreate the details that decorated the original joinery.">Używamy drewna najlepszej jakości. Po wykonaniu ościeżnic i skrzydeł odtwarzamy detale, które zdobiły stolarkę w oryginale.</p></div></div>
+   <div class="krok"><img src="img/w-luki.webp" width="384" height="512" alt="Gotowe okna łukowe po malowaniu" loading="lazy"><div><b>III</b><h3 data-en="Handwork and paint">Ręczna praca i malowanie</h3><p data-en="The details are made by hand, so every batch is unique. We prime the elements and spray-paint them twice against water, wind and sun.">Detale wykonujemy ręcznie, dlatego każda partia jest unikatowa. Elementy gruntujemy i dwukrotnie malujemy ciśnieniowo, chroniąc je przed wodą, wiatrem i słońcem.</p></div></div>
+   <div class="krok"><img src="img/w-skrzydlo.webp" width="336" height="448" alt="Okno z dopasowanymi okuciami" loading="lazy"><div><b>IV</b><h3 data-en="Hardware">Okucia</h3><p data-en="Handles, hinges and fittings are chosen individually. In most cases we recreate the original systems to stay as close to the original as possible.">Klamki, zawiasy i okucia dobieramy indywidualnie. Najczęściej odtwarzamy oryginalne systemy, żeby jak najbardziej zbliżyć się do pierwowzoru.</p></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="sek szara" id="eksport">
+ <div class="w eks">
+  <div class="tx">
+   <div class="tyt" style="margin-bottom:24px">
+    <svg class="wieza zn" viewBox="0 0 40 58" aria-hidden="true"><path d="M0 0h10v7h5V0h10v7h5V0h10v14H0zM0 16h19v9H0zM21 16h19v9H21zM0 27h19v9H0zM21 27h19v9H21zM0 38h19v9H0zM21 38h19v9H21zM0 49h19v9H0zM21 49h19v9H21z"/></svg>
+    <h2 data-en="Windows from Łomnica in Europe and beyond">Okna z Łomnicy w Europie i dalej</h2>
+   </div>
+   <p data-en="Our windows serve people in hundreds of buildings in eastern Germany, decorate palaces in Poland and townhouses in Edinburgh. We are developing cooperation with new markets, also outside Europe: heritage buildings, sacred architecture and public buildings.">Nasze okna służą w kilkuset budynkach we wschodnich Niemczech, zdobią pałace w Polsce i kamienice w Edynburgu. Rozwijamy współpracę z kolejnymi rynkami, także poza Europą: zabytki, architektura sakralna i budynki użyteczności publicznej.</p>
+   <ul class="kraje"><li data-en="Poland">Polska</li><li data-en="Germany">Niemcy</li><li data-en="Scotland">Szkocja</li><li data-en="New markets">Nowe rynki</li></ul>
+  </div>
+  <div class="wersje">
+   <h3 data-en="The site in your language">Strona w Twoim języku</h3>
+   <p data-en="The whole site can be switched to English. French and Arabic versions are being prepared for partners from new markets.">Całą stronę można przełączyć na angielski. Wersje francuską i arabską przygotowujemy z myślą o partnerach z nowych rynków.</p>
+   <div class="wbtn" role="group" aria-label="Wersja językowa">
+    <button type="button" data-lang="pl" aria-pressed="true">Polski</button>
+    <button type="button" data-lang="en" aria-pressed="false">English</button>
+    <button type="button" class="wkr" data-lang="fr" aria-pressed="false">Français<small data-en="coming soon">wkrótce</small></button>
+    <button type="button" class="wkr" data-lang="ar" aria-pressed="false" lang="ar">العربية<small data-en="coming soon">wkrótce</small></button>
+   </div>
+   <p class="komunikat" id="komunikat" aria-live="polite"></p>
+  </div>
+ </div>
+</section>
+
+<section class="sek" id="kontakt">
+ <div class="w kont">
+  <div class="dane">
+   <div class="tyt" style="margin-bottom:10px">
+    <svg class="wieza zn" viewBox="0 0 40 58" aria-hidden="true"><path d="M0 0h10v7h5V0h10v7h5V0h10v14H0zM0 16h19v9H0zM21 16h19v9H21zM0 27h19v9H0zM21 27h19v9H21zM0 38h19v9H0zM21 38h19v9H21zM0 49h19v9H0zM21 49h19v9H21z"/></svg>
+    <h2 data-en="Tell us about your building">Opowiedz nam o swoim obiekcie</h2>
+   </div>
+   <p style="color:var(--mut)" data-en="Send a few photos of the existing windows or the façade. We will reply and arrange a site visit.">Wyślij kilka zdjęć obecnych okien albo elewacji. Odpowiemy i umówimy przyjazd na budowę.</p>
+   <dl>
+    <div><dt data-en="MOBILE">TELEFON</dt><dd><a href="tel:+48604532840">604 532 840</a>, <a href="tel:+48531336655">531 336 655</a></dd></div>
+    <div><dt data-en="LANDLINE">TEL./FAX</dt><dd><a href="tel:+48757131845">75 713 18 45</a></dd></div>
+    <div><dt>E-MAIL</dt><dd><a href="mailto:info@ann-marc.com">info@ann-marc.com</a></dd></div>
+    <div><dt data-en="WORKSHOP">STOLARNIA</dt><dd>ul. Górna 3, 58-508 Łomnica</dd></div>
+   </dl>
+   <div class="mapa" id="mapa" data-src="https://www.google.com/maps?q=G%C3%B3rna+3,+58-508+%C5%81omnica&amp;output=embed"></div>
+  </div>
+  <form class="form" id="form">
+   <label><span data-en="Name">Imię i nazwisko</span><input name="imie" autocomplete="name" required></label>
+   <label><span data-en="Phone or e-mail">Telefon lub e-mail</span><input name="kontakt" required></label>
+   <label><span data-en="I am interested in">Interesuje mnie</span><select name="temat"><option data-en="Historic windows">Okna historyczne</option><option data-en="Doors">Drzwi</option><option data-en="Half-timbered house">Dom szachulcowy</option><option data-en="Export / other">Eksport / inne</option></select></label>
+   <label><span data-en="About the building">Kilka słów o obiekcie</span><textarea name="opis"></textarea></label>
+   <button class="btn btn-g" type="submit" data-en="Send enquiry">Wyślij zapytanie</button>
+   <p class="info" id="form-info" data-en="Demo form in the preview, it does not send messages yet.">Formularz pokazowy w podglądzie, jeszcze nie wysyła wiadomości.</p>
+  </form>
+ </div>
+</section>
+</main>
+
+<footer class="stopka">
+ <div class="w">
+  <a class="logo" href="#top" aria-label="Ann-Marc">
+   <span class="kw"><svg class="wieza" viewBox="0 0 40 58" aria-hidden="true"><path d="M0 0h10v7h5V0h10v7h5V0h10v14H0zM0 16h19v9H0zM21 16h19v9H21zM0 27h19v9H0zM21 27h19v9H21zM0 38h19v9H0zM21 38h19v9H21zM0 49h19v9H0zM21 49h19v9H21z"/></svg></span>
+   <span class="nz"><b>ANN-MARC</b><small>EXCLUSIVE CARPENTRY</small></span>
+  </a>
+  <div><h4 data-en="WORKSHOP">STOLARNIA</h4><p>FPHU „Ann-Marc”<br>mgr inż. Bogusław Malantowicz<br>ul. Górna 3, 58-508 Łomnica</p></div>
+  <div><h4 data-en="CONTACT">KONTAKT</h4><p><a href="tel:+48604532840">604 532 840</a><br><a href="tel:+48531336655">531 336 655</a><br><a href="mailto:info@ann-marc.com">info@ann-marc.com</a></p></div>
+  <div><h4 data-en="OFFER">OFERTA</h4><p><a href="#okna" data-en="Historic windows">Okna historyczne</a><br><a href="#realizacje" data-en="Projects">Realizacje</a><br><a href="#szachulec" data-en="Half-timbered houses">Domy szachulcowe</a></p></div>
+  <div class="dol"><span>© 2026 Ann-Marc</span><a class="wylinka-badge" href="https://wylinka.pl/?utm_source=ann-marc.com&amp;utm_medium=stopka&amp;utm_campaign=wykonanie" rel="noopener" title="Strona wykonana przez Wylinka"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="currentColor"><path d="M9.8 22.8l-1.2-7.9 2.2-3.7 15.5 4.6-.5 1.5-7.2 5.5 4.7 15.6 5-15.6 7 0 4.1 12.7-4.2-.9-2.6 1.8-.8-2.2-5.3 15.6-4.3 0 .4 .2-2.1 2.8-1.3-1.1 1.1-1.4-3.1 .2-.1-1.7 2.2-.1-5.7-16.5-4.8 .6-.8 3.1 0 .5-.3 .5 .8 2.2-1.6 .5-.4-1.3-.8 1.6-1.5-.8 .8-1.6-1.4 .6-.6-1.6 2.3-.8 .2-.4 1.3-4.8 5.9-.8-2.4-6.9zM15.2 13.7l-.1-.4-.4 .8-.1 .8 .1 1 .1 .4 .3 .7 .3-.9 .1-.7 0-.8z"/><path class="wy-pod" d="M37.1 49.8l-4.5-13.3 2.6-1.8 4.2 .9 .9 2.8 3-9.7 0-.5 .1-.8 3.2-8.4 .5-1 .6-1 .9-1.1 1.3-1 1.1-.7 1.4-.5 1.4-.3 .7 0 .9 0 1.2 .3 1.4 .6 .8 .5 .7 .7 .6 .7 .5 .9 .3 .9 .1 .9 0 .8-.2 .9-.5 .9-.5 .6-.7 .5-.7 .3-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.6-.1-.6-.3-.7-.4-.5-.4-.4-.5-.3-.6-.3-.7 0-.7 .1-.6 .1-.5 .4-.5 .5-.3 .5-.2 .7-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1-2.1-2.8 .4-.2z"/><path class="wy-old" d="M40.8 50l.4-.2-4.1 0-4.2-12.5 2.5-1.7 4.3 .9 .6 1.9 .6-1.6 0-.3 2.4-7.8 0-.5 .1-.8 3.2-8.4 .4-.8 .6-.9 .9-1.2 .9-.9 1.3-.8 1.4-.6 1.2-.3 1.4-.1 1.3 .1 .6 .2 .8 .3 1.1 .6 .9 .7 .7 .9 .5 .9 .3 .9 .1 1.1-.1 .9-.3 .9-.4 .7-.6 .7-.6 .4-.6 .2-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.5-.1-.6-.2-.6-.3-.5-.4-.5-.5-.3-.6-.3-.7-.1-.6 0-.6 .1-.6 .3-.6 .5-.3 .4-.2 .5-.1 .5-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1zM49.6 17.1l.6 1.7-1.5 1.9 .4 .4 1.8-2.1-.7-2.1zM48.1 28.3l.5 1.8-1.7 1.8 .4 .4 1.9-2-.6-2.2zM37.9 41.7l1.7-1.5-.4-.4-1.7 1.4zM42.6 38.7l-1.5 2.8 1.1 2-1.3 2.6 .5 .2 1.5-2.8-1.1-2 1.4-2.5z"/></svg><span>wykonanie: <b>Wylinka</b></span></a></div>
+ </div>
+</footer>
+
+<script>
+(function(){
+var nag=document.getElementById('nag');
+function sc(){nag.classList.toggle('tlo',scrollY>40)}sc();addEventListener('scroll',sc,{passive:true});
+var b=document.getElementById('burg'),m=document.getElementById('mmenu');
+b.addEventListener('click',function(){var o=m.classList.toggle('otw');b.setAttribute('aria-expanded',o);nag.classList.toggle('tlo',o||scrollY>40)});
+m.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){m.classList.remove('otw');b.setAttribute('aria-expanded',false)})});
+/* przewijanie torow mysza */
+document.querySelectorAll('[data-tor]').forEach(function(t){
+ var d=false,x0=0,s0=0,mv=0;
+ t.addEventListener('pointerdown',function(e){if(e.pointerType!=='mouse')return;d=true;mv=0;x0=e.clientX;s0=t.scrollLeft;t.classList.add('ciag')});
+ addEventListener('pointermove',function(e){if(!d)return;mv=Math.abs(e.clientX-x0);t.scrollLeft=s0-(e.clientX-x0)});
+ addEventListener('pointerup',function(){if(!d)return;d=false;t.classList.remove('ciag')});
+});
+document.querySelectorAll('[data-kier]').forEach(function(k){k.addEventListener('click',function(){var t=document.getElementById('tor-real');var c=t.firstElementChild.getBoundingClientRect().width+18;t.scrollBy({left:c*k.dataset.kier,behavior:'smooth'})})});
+/* jezyki */
+var el=[].slice.call(document.querySelectorAll('[data-en]'));
+el.forEach(function(e){e.dataset.pl=e.innerHTML});
+var kom=document.getElementById('komunikat'),lang='pl';
+function ustaw(l){
+ if(l==='fr'||l==='ar'){kom.textContent=lang==='en'?(l==='fr'?'French version coming soon.':'Arabic version coming soon.'):(l==='fr'?'Wersja francuska w przygotowaniu.':'Wersja arabska w przygotowaniu.');return}
+ lang=l;document.documentElement.lang=l;kom.textContent='';
+ el.forEach(function(e){e.innerHTML=l==='en'?e.dataset.en:e.dataset.pl});
+ document.querySelectorAll('[data-lang]').forEach(function(x){x.setAttribute('aria-pressed',x.dataset.lang===l)});
+}
+document.querySelectorAll('[data-lang]').forEach(function(x){x.addEventListener('click',function(){ustaw(x.dataset.lang)})});
+/* formularz pokazowy */
+document.getElementById('form').addEventListener('submit',function(e){e.preventDefault();var i=document.getElementById('form-info');i.textContent=lang==='en'?'Thank you. This is a preview, the form will send messages on the finished site.':'Dziękujemy. To podgląd, formularz zacznie wysyłać wiadomości na gotowej stronie.'});
+/* mapa przy przewinieciu */
+var mp=document.getElementById('mapa');
+if('IntersectionObserver' in window){new IntersectionObserver(function(en,o){if(en[0].isIntersecting){mp.innerHTML='<iframe title="Mapa dojazdu" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="'+mp.dataset.src+'"></iframe>';o.disconnect()}},{rootMargin:'300px'}).observe(mp)}
+})();
+</script>
+</body>
+</html>
