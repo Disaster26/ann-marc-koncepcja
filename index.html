@@ -144,6 +144,21 @@ p{margin:0 0 1em}
 .pp figure{margin:0;flex:1;position:relative}
 .pp img{width:100%;aspect-ratio:4/3;object-fit:cover}
 .pp figcaption{position:absolute;left:8px;top:8px;background:var(--noc);color:#fff;font:700 12px/1 Manrope,sans-serif;padding:7px 9px;letter-spacing:.04em}
+.nowy{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:#E9DCC4;padding:6px;align-self:start}
+.nowy figure{margin:0;position:relative;overflow:hidden}
+.nowy figure.gl{grid-column:1/-1}
+.nowy img{width:100%;height:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.nowy figcaption{position:absolute;left:0;bottom:0;right:0;padding:24px 12px 10px;font-size:13px;line-height:1.35;background:linear-gradient(transparent,rgba(6,26,24,.9))}
+.nowy .zn2{position:absolute;left:10px;top:10px;background:var(--tur2);color:var(--noc);font:800 12px/1 Manrope,sans-serif;letter-spacing:.06em;padding:7px 9px}
+.zreal{margin-top:56px;border-top:1px solid rgba(255,255,255,.18);padding-top:30px}
+.zreal h3{margin:0 0 8px}
+.zreal>p{color:#C7D9D7;margin:0 0 20px;max-width:60ch}
+.zgal{display:grid;grid-template-columns:repeat(2,1fr);gap:6px}
+.zgal figure{margin:0;position:relative;overflow:hidden}
+.zgal img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.zgal figcaption{position:absolute;left:0;bottom:0;right:0;padding:20px 10px 8px;font-size:12.5px;line-height:1.3;background:linear-gradient(transparent,rgba(6,26,24,.9))}
+@media (min-width:760px){.zgal{grid-template-columns:repeat(3,1fr)}}
+@media (min-width:1100px){.zgal{grid-template-columns:repeat(5,1fr)}}
 @media (min-width:960px){.szach{grid-template-columns:1fr 1.1fr;gap:72px;align-items:center}}
 /* proces */
 .kroki{display:grid;gap:22px;counter-reset:k}
@@ -307,6 +322,7 @@ p{margin:0 0 1em}
    <p data-en="Swipe to see more projects from Poland, Germany and Scotland.">Przesuń, żeby zobaczyć kolejne realizacje z Polski, Niemiec i Szkocji.</p>
   </div>
   <div class="tor" data-tor id="tor-real">
+   <figure class="rk"><div class="fot"><img src="img/r-przyslup-okna.webp" width="1400" height="1050" alt="Zabytkowy dom z murem pruskim z nowymi oknami Ann-Marc" loading="lazy"></div><figcaption><b data-en="Half-timbered house">Dom z murem pruskim</b><span data-en="windows with surrounds">okna z obramieniami</span></figcaption></figure>
    <figure class="rk"><div class="fot"><img src="img/r-karpniki.webp" width="686" height="515" alt="Pałac w Karpnikach po wymianie okien" loading="lazy"></div><figcaption><b data-en="Karpniki Palace">Pałac w Karpnikach</b><span data-en="Poland">Polska</span></figcaption></figure>
    <figure class="rk"><div class="fot"><img src="img/r-proszowka.webp" width="676" height="507" alt="Pałac w Proszówce, fasada z nowymi oknami" loading="lazy"></div><figcaption><b data-en="Proszówka Palace">Pałac w Proszówce</b><span data-en="Poland">Polska</span></figcaption></figure>
    <figure class="rk"><div class="fot"><img src="img/r-ciech.webp" width="676" height="507" alt="Pałac w Ciechanowicach z nowymi oknami" loading="lazy"></div><figcaption><b>Ciechanowice</b><span data-en="Poland">Polska</span></figcaption></figure>
@@ -328,20 +344,27 @@ p{margin:0 0 1em}
     <span class="nowosc" data-en="NEW">NOWOŚĆ</span>
     <h2 data-en="Half-timbered houses, built by joiners">Domy szachulcowe, zbudowane rękami stolarzy</h2>
    </div>
-   <p data-en="Half-timbering is a timber frame filled with masonry, a tradition of Lower Silesia, Lusatia and Saxony. For years we have been making windows for such houses. Now we are starting to build the houses themselves, with the same care for wood and detail.">Szachulec, czyli mur pruski, to drewniana konstrukcja szkieletowa wypełniona murem, tradycja Dolnego Śląska, Łużyc i Saksonii. Od lat robimy okna do takich domów. Teraz wprowadzamy produkcję samych domów szachulcowych, z tą samą dbałością o drewno i detal.</p>
+   <p data-en="Half-timbering is a timber frame filled with masonry, a tradition of Lower Silesia, Lusatia and Saxony. For years we have been making windows for such houses. Now we are starting to build the houses themselves, with the same care for wood and detail. The photos show our new project: the frame of a house with windows and doors from our workshop.">Szachulec, czyli mur pruski, to drewniana konstrukcja szkieletowa wypełniona murem, tradycja Dolnego Śląska, Łużyc i Saksonii. Od lat robimy okna do takich domów. Teraz wprowadzamy produkcję samych domów szachulcowych, z tą samą dbałością o drewno i detal. Na zdjęciach nasz nowy projekt: szkielet domu z gotowymi oknami i drzwiami z naszej stolarni.</p>
    <p data-en="We deliver throughout Poland. Ask about a half-timbered house for a plot, an agritourism business or a reconstruction of a historic building.">Realizujemy w całej Polsce. Zapytaj o dom szachulcowy na działkę, pod agroturystykę albo jako odtworzenie historycznego budynku.</p>
    <a class="btn btn-j" href="#kontakt" data-en="Ask about a half-timbered house">Zapytaj o dom szachulcowy</a>
   </div>
   <div>
-   <div class="ramy">
-    <figure><img src="img/s-drezno.webp" width="652" height="455" alt="Dom szachulcowy w Dreźnie z oknami Ann-Marc" loading="lazy" style="aspect-ratio:auto"><figcaption data-en="Dresden, half-timbered house with our windows">Drezno, dom szachulcowy z naszymi oknami</figcaption></figure>
-    <figure><img src="img/s-nossen.webp" width="618" height="410" alt="Dom szachulcowy w Nossen" loading="lazy"><figcaption>Nossen</figcaption></figure>
-    <figure><img src="img/s-radebeul97.webp" width="649" height="457" alt="Budynek z murem pruskim w Radebeul" loading="lazy"><figcaption>Radebeul</figcaption></figure>
+   <div class="nowy">
+    <figure class="gl"><img src="img/n-szkielet-bok.webp" width="1008" height="756" alt="Szkielet nowego domu szachulcowego Ann-Marc z oknami i drzwiami" loading="lazy"><span class="zn2" data-en="NEW PROJECT">NOWY PROJEKT</span><figcaption data-en="Our new half-timbered house during construction">Nasz nowy dom szachulcowy w trakcie budowy</figcaption></figure>
+    <figure><img src="img/n-szkielet-front.webp" width="734" height="550" alt="Szkielet nowego domu szachulcowego od frontu" loading="lazy"><figcaption data-en="The same house from the front">Ten sam dom od frontu</figcaption></figure>
+    <figure><img src="img/r-przyslup-okna.webp" width="1400" height="1050" alt="Zabytkowy dom z murem pruskim i oknami Ann-Marc w kolorze miętowym" loading="lazy"><figcaption data-en="Historic half-timbered house with our windows">Zabytkowy dom z murem pruskim i naszymi oknami</figcaption></figure>
    </div>
-   <div class="pp">
-    <figure><img src="img/s-przed.webp" width="653" height="490" alt="Dom szachulcowy w Pieszycach przed remontem" loading="lazy"><figcaption data-en="BEFORE">PRZED</figcaption></figure>
-    <figure><img src="img/p-pieszyce.webp" width="686" height="515" alt="Dom szachulcowy w Pieszycach po remoncie" loading="lazy"><figcaption data-en="AFTER">PO</figcaption></figure>
-   </div>
+  </div>
+ </div>
+ <div class="w zreal">
+  <h3 data-en="Already completed">Już zrealizowane</h3>
+  <p data-en="Half-timbered buildings in Poland and Germany with our windows, made in the 1990s and later.">Budynki z murem pruskim w Polsce i w Niemczech z naszymi oknami, realizacje od lat 90.</p>
+  <div class="zgal">
+   <figure><img src="img/s-drezno.webp" width="652" height="455" alt="Dom szachulcowy w Dreźnie z oknami Ann-Marc" loading="lazy"><figcaption data-en="Dresden">Drezno</figcaption></figure>
+   <figure><img src="img/s-nossen.webp" width="618" height="410" alt="Dom szachulcowy w Nossen" loading="lazy"><figcaption>Nossen</figcaption></figure>
+   <figure><img src="img/s-radebeul97.webp" width="649" height="457" alt="Budynek z murem pruskim w Radebeul" loading="lazy"><figcaption>Radebeul</figcaption></figure>
+   <figure><img src="img/s-przed.webp" width="653" height="490" alt="Dom szachulcowy w Pieszycach przed remontem" loading="lazy"><figcaption data-en="Pieszyce, before">Pieszyce, przed</figcaption></figure>
+   <figure><img src="img/p-pieszyce.webp" width="686" height="515" alt="Dom szachulcowy w Pieszycach po remoncie" loading="lazy"><figcaption data-en="Pieszyce, after">Pieszyce, po</figcaption></figure>
   </div>
  </div>
 </section>
@@ -394,7 +417,7 @@ p{margin:0 0 1em}
    </div>
    <p style="color:var(--mut)" data-en="Send a few photos of the existing windows or the façade. We will reply and arrange a site visit.">Wyślij kilka zdjęć obecnych okien albo elewacji. Odpowiemy i umówimy przyjazd na budowę.</p>
    <dl>
-    <div><dt data-en="MOBILE">TELEFON</dt><dd><a href="tel:+48604532840">604 532 840</a>, <a href="tel:+48531336655">531 336 655</a></dd></div>
+    <div><dt data-en="MOBILE">TELEFON</dt><dd><a href="tel:+48604532840">604 532 840</a>, <a href="tel:+48533125818">533 125 818</a></dd></div>
     <div><dt data-en="LANDLINE">TEL./FAX</dt><dd><a href="tel:+48757131845">75 713 18 45</a></dd></div>
     <div><dt>E-MAIL</dt><dd><a href="mailto:info@ann-marc.com">info@ann-marc.com</a></dd></div>
     <div><dt data-en="WORKSHOP">STOLARNIA</dt><dd>ul. Górna 3, 58-508 Łomnica</dd></div>
@@ -420,7 +443,7 @@ p{margin:0 0 1em}
    <span class="nz"><b>ANN-MARC</b><small>EXCLUSIVE CARPENTRY</small></span>
   </a>
   <div><h4 data-en="WORKSHOP">STOLARNIA</h4><p>FPHU „Ann-Marc”<br>mgr inż. Bogusław Malantowicz<br>ul. Górna 3, 58-508 Łomnica</p></div>
-  <div><h4 data-en="CONTACT">KONTAKT</h4><p><a href="tel:+48604532840">604 532 840</a><br><a href="tel:+48531336655">531 336 655</a><br><a href="mailto:info@ann-marc.com">info@ann-marc.com</a></p></div>
+  <div><h4 data-en="CONTACT">KONTAKT</h4><p><a href="tel:+48604532840">604 532 840</a><br><a href="tel:+48533125818">533 125 818</a><br><a href="mailto:info@ann-marc.com">info@ann-marc.com</a></p></div>
   <div><h4 data-en="OFFER">OFERTA</h4><p><a href="#okna" data-en="Historic windows">Okna historyczne</a><br><a href="#realizacje" data-en="Projects">Realizacje</a><br><a href="#szachulec" data-en="Half-timbered houses">Domy szachulcowe</a></p></div>
   <div class="dol"><span>© 2026 Ann-Marc</span><a class="wylinka-badge" href="https://wylinka.pl/?utm_source=ann-marc.com&amp;utm_medium=stopka&amp;utm_campaign=wykonanie" rel="noopener" title="Strona wykonana przez Wylinka"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="currentColor"><path d="M9.8 22.8l-1.2-7.9 2.2-3.7 15.5 4.6-.5 1.5-7.2 5.5 4.7 15.6 5-15.6 7 0 4.1 12.7-4.2-.9-2.6 1.8-.8-2.2-5.3 15.6-4.3 0 .4 .2-2.1 2.8-1.3-1.1 1.1-1.4-3.1 .2-.1-1.7 2.2-.1-5.7-16.5-4.8 .6-.8 3.1 0 .5-.3 .5 .8 2.2-1.6 .5-.4-1.3-.8 1.6-1.5-.8 .8-1.6-1.4 .6-.6-1.6 2.3-.8 .2-.4 1.3-4.8 5.9-.8-2.4-6.9zM15.2 13.7l-.1-.4-.4 .8-.1 .8 .1 1 .1 .4 .3 .7 .3-.9 .1-.7 0-.8z"/><path class="wy-pod" d="M37.1 49.8l-4.5-13.3 2.6-1.8 4.2 .9 .9 2.8 3-9.7 0-.5 .1-.8 3.2-8.4 .5-1 .6-1 .9-1.1 1.3-1 1.1-.7 1.4-.5 1.4-.3 .7 0 .9 0 1.2 .3 1.4 .6 .8 .5 .7 .7 .6 .7 .5 .9 .3 .9 .1 .9 0 .8-.2 .9-.5 .9-.5 .6-.7 .5-.7 .3-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.6-.1-.6-.3-.7-.4-.5-.4-.4-.5-.3-.6-.3-.7 0-.7 .1-.6 .1-.5 .4-.5 .5-.3 .5-.2 .7-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1-2.1-2.8 .4-.2z"/><path class="wy-old" d="M40.8 50l.4-.2-4.1 0-4.2-12.5 2.5-1.7 4.3 .9 .6 1.9 .6-1.6 0-.3 2.4-7.8 0-.5 .1-.8 3.2-8.4 .4-.8 .6-.9 .9-1.2 .9-.9 1.3-.8 1.4-.6 1.2-.3 1.4-.1 1.3 .1 .6 .2 .8 .3 1.1 .6 .9 .7 .7 .9 .5 .9 .3 .9 .1 1.1-.1 .9-.3 .9-.4 .7-.6 .7-.6 .4-.6 .2-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.5-.1-.6-.2-.6-.3-.5-.4-.5-.5-.3-.6-.3-.7-.1-.6 0-.6 .1-.6 .3-.6 .5-.3 .4-.2 .5-.1 .5-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1zM49.6 17.1l.6 1.7-1.5 1.9 .4 .4 1.8-2.1-.7-2.1zM48.1 28.3l.5 1.8-1.7 1.8 .4 .4 1.9-2-.6-2.2zM37.9 41.7l1.7-1.5-.4-.4-1.7 1.4zM42.6 38.7l-1.5 2.8 1.1 2-1.3 2.6 .5 .2 1.5-2.8-1.1-2 1.4-2.5z"/></svg><span>wykonanie: <b>Wylinka</b></span></a></div>
  </div>
