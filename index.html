@@ -157,7 +157,8 @@ p{margin:0 0 1em}
 .zgal figure{margin:0;position:relative;overflow:hidden}
 .zgal img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
 .zgal figcaption{position:absolute;left:0;bottom:0;right:0;padding:20px 10px 8px;font-size:12.5px;line-height:1.3;background:linear-gradient(transparent,rgba(6,26,24,.9))}
-@media (min-width:760px){.zgal{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:519px){.zgal figure:last-child{grid-column:1/-1}}
+@media (min-width:520px) and (max-width:1099px){.zgal{grid-template-columns:repeat(6,1fr)}.zgal figure{grid-column:span 2}.zgal figure:nth-child(n+4){grid-column:span 3}}
 @media (min-width:1100px){.zgal{grid-template-columns:repeat(5,1fr)}}
 @media (min-width:960px){.szach{grid-template-columns:1fr 1.1fr;gap:72px;align-items:center}}
 /* proces */
